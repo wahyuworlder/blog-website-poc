@@ -43,5 +43,14 @@
     "tailwindcss": "^4.0.14",
     "typescript": "^5",
     "typescript-eslint": "^8.26.1"
+  },
+  "lint-staged": {
+    "src/**/!(*.test).{js,jsx,ts,tsx}": [
+      "eslint --max-warnings=0 src/ --fix",
+      "prettier -w src/  --ignore-path .prettierignore"
+    ],
+    "src/**/*.{json,css,scss,md,webmanifest}": [
+      "prettier -w src/"
+    ]
   }
 }
