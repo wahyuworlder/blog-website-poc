@@ -1,0 +1,14 @@
+{
+  "types": [
+    { "type": "feat", "section": "Features" },
+    { "type": "fix", "section": "Bug Fixes" },
+    { "type": "perf", "hidden": "Performances" },
+    { "type": "style", "hidden": "Stylings" },
+    { "type": "chore", "hidden": true },
+    { "type": "build", "section": true },
+    { "type": "docs", "hidden": true },
+    { "type": "refactor", "hidden": true },
+    { "type": "revert", "hidden": true },
+    { "type": "test", "hidden": true }
+  ]
+}
