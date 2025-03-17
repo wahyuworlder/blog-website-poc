@@ -13,12 +13,12 @@ export default [
   {
     ...pluginReact.configs.flat.recommended,
     rules: {
-      'react/react-in-jsx-scope': 'off', // Nonaktifkan aturan ini
+      'react/react-in-jsx-scope': 'off',
     },
   },
   {
     plugins: {
-      '@next/next': nextPlugin, // Tambahkan plugin Next.js
+      '@next/next': nextPlugin,
     },
   },
 ]
