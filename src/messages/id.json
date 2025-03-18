@@ -1,0 +1,9 @@
+{
+  "HomePage": {
+    "title": "Halo Dunia!",
+    "about": "Pergi ke halaman about"
+  },
+  "AboutPage": {
+    "title": "Ini halaman about"
+  }
+}
